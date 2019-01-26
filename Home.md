@@ -10,6 +10,7 @@
 # SDK
 https://developer.oculus.com/rift/
 C++ based https://developer.oculus.com/documentation/pcsdk/latest/concepts/book-dg/
+install windows sdk 8.1 for vs 2017 - https://developer.microsoft.com/en-us/windows/downloads/sdk-archive
 https://developer.oculus.com/documentation/unity/latest/concepts/book-unity-gsg/
 Epic games - blueprint related - https://developer.oculus.com/documentation/unreal/latest/concepts/unreal-engine/
 
